@@ -19,3 +19,4 @@ Discord Server for Spanish-Speaking TDA Worldwide Community: [LINK](https://disc
 * ["Comparison of finite metric spaces via persistence matching diagrams"](files/CUNEF_6_Marzo_25.pdf) by [Álvaro Torras-Casas](https://alvaro-torras-casas.org), March 6th 2025. [VIDEO](https://www.youtube.com/watch?v=bdlStTO7ruQ)
 * ["Spaces of persistence diagrams and beyond"](files/Optimal_partial_transport_and_TDA__slides_.pdf) by [Mauricio Ché-Moguel](https://sites.google.com/view/mauriciochemoguel/), May 29th 2025.
 * ["The Pareto Grid in Multiparameter Persistence"](files/Slides_Madrid.pdf) by [Eloy Mosig García](https://sites.google.com/view/eloymosiggarcia/), March 24th 2026.
+* ["Effective Resistance in Simplicial Complexes: Generalizations and Properties"](files/effective-resistance.pdf) by [Inés García-Redondo](https://sites.google.com/view/ines-garcia-redondo/home), May 11th 2026.
