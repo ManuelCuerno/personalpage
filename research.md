@@ -9,11 +9,13 @@ title: Research
 * [On the reach of isometric embeddings into Wasserstein type spaces](https://link.springer.com/article/10.1007/s12220-024-01821-4) (with [Javier Casado](https://javiercasadoa.github.io/personalpage/) and [Jaime Santos-Rodríguez](http://jaime-santos.github.io/math/), 2024). The Journal of Geometric Analysis, 34, 370 (2024) DOI: [https://doi.org/10.1007/s12220-024-01821-4](https://doi.org/10.1007/s12220-024-01821-4)
 * [Topological Data Analysis in ATM: the shape of big flight data sets](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0318108) (with [Luis Guijarro](https://matematicas.uam.es/~luis.guijarro/), [Rosa María Arnaldo Valdés](https://www.upm.es/observatorio/vi/index.jsp?pageac=investigador.jsp&idInvestigador=7789) and [Fernando Gómez Comendador](https://www.upm.es/observatorio/vi/index.jsp?pageac=investigador.jsp&idInvestigador=5340), 2025). PLoS ONE 20(2): e0318108. DOI: [https://doi.org/10.1371/journal.pone.0318108](https://doi.org/10.1371/journal.pone.0318108])
 * [Finding patterns of meaning: Reassessing Construal Clustering via Bipolar Class Analysis](https://arxiv.org/abs/2404.17042v2) (with [Fernando Galaz-García](https://www.durham.ac.uk/staff/fernando-galaz-garcia/), [Sergio Galaz-García](https://sergiogalazgarcia.com/) and [Telmo Pérez-Izquierdo](https://telmoperiz.github.io), 2026). Humanities and Social Sciences Communications. *Accepted*
+
  
 
 ## Pre-prints
 * [Metric pairs and tuples in theory and applications](https://arxiv.org/abs/2505.12735) (with [Andrés Ahumada Gómez](https://sites.google.com/view/andres-ahumada-gomez) and [Mauricio Che](https://sites.google.com/view/mauriciochemoguel/), 2025) *Preprint*
 * [Quantifying displacement: an urban expansion consequence via persistent homology](https://arxiv.org/abs/2512.10753) (with [Rita Rodríguez Vázquez](https://www.cunef.edu/claustro-e-investigacion/rodriguez-vazquez-rita/), 2025) *Preprint*
+* Pol-Axes Survey: Political Opinion & Behavior in Germany, Spain, and the United Kingdom (with [Fernando Galaz-García](https://www.durham.ac.uk/staff/fernando-galaz-garcia/), [Sergio Galaz-García](https://sergiogalazgarcia.com/), Victoria Pelayo Alvaredo, and [Telmo Pérez-Izquierdo](https://telmoperiz.github.io), 2026). *Submitted*
    
 
 ## Non-index publications
