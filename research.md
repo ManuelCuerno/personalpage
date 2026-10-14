@@ -15,6 +15,7 @@ title: Research
 
 
 ## Pre-prints
+* [Embattled Identities: Masculinities and Organizational Behavior in the Iranian Sphere of Influence](https://doi.org/10.31235/osf.io/hnqw3_v1) (with Vanessa Zorrilla-Muñoz and Ines Juaristi, 2026). SocArXiv. *Preprint*
 * [Metric pairs and tuples in theory and applications](https://arxiv.org/abs/2505.12735) (with [Andrés Ahumada Gómez](https://sites.google.com/view/andres-ahumada-gomez) and [Mauricio Che](https://sites.google.com/view/mauriciochemoguel/), 2025) *Preprint*
 * [Quantifying displacement: an urban expansion consequence via persistent homology](https://arxiv.org/abs/2512.10753) (with [Rita Rodríguez Vázquez](https://www.cunef.edu/claustro-e-investigacion/rodriguez-vazquez-rita/), 2025) *Preprint*
 * Pol-Axes Survey: Political Opinion & Behavior in Germany, Spain, and the United Kingdom (with [Fernando Galaz-García](https://www.durham.ac.uk/staff/fernando-galaz-garcia/), [Sergio Galaz-García](https://sergiogalazgarcia.com/), Victoria Pelayo Alvaredo, and [Telmo Pérez-Izquierdo](https://telmoperiz.github.io), 2026). *Submitted*
