@@ -9,7 +9,7 @@ I am Assistant Professor (Tenure-Track) at [CUNEF Universidad](https://www.cunef
 
 Today my work moves between pure and applied mathematics. On the theoretical side I continue in metric geometry and the foundations of TDA; on the applied side I use topological and geometric tools to study questions in the Social Sciences and beyond — from political polarization and public opinion to urban dynamics, health and ageing. Building this bridge, bringing *the shape of data* to problems usually far from mathematics, is what I enjoy most.
 
-I am the Principal Investigator of the two-year BBVA Foundation *Prismas y Problemas* project *"Charting Political Ideological Landscapes in Europe: Fault Lines and Opportunities (POL-AXES)"*, and I collaborate with researchers across mathematics, political science, engineering and health. You can find my articles, preprints and talks in the [Research](research) and [Talks](talks) sections, and a full overview in my [CV](cv).
+I am the Principal Investigator of the two-year BBVA Foundation *Prismas y Problemas* project *"Charting Political Ideological Landscapes in Europe: Fault Lines and Opportunities (POL-AXES)"*, and I collaborate with researchers across mathematics, political science, engineering and health. You can find my articles, preprints and talks in the [Research](research) and [Talks](talks) sections.
 
 I am always happy to discuss potential collaborations — feel free to <a href = "mailto: manuel.mellado@cunef.edu">get in touch</a>.
 
