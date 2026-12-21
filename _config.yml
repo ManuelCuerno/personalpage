@@ -9,6 +9,8 @@ logo: files/pics/manuel_china.jpeg
 navigation:
   - name: RESEARCH
     url: research
+  - name: OTHER CONTRIBUTIONS
+    url: other
   - name: PROJECTS
     url: projects
   - name: TALKS & CONFERENCES
