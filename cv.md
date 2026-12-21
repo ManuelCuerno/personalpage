@@ -7,8 +7,8 @@ title: CV
 
 ### Education
 
-* **PhD in Mathematics**. Universidad Autónoma de Madrid (2018-2024, Expected).
-* **Visiting Graduate Student**. Durham University (03/2023-06/2023, Expected).
+* **PhD in Mathematics**. Universidad Autónoma de Madrid (2018-2024).
+* **Visiting Graduate Student**. Durham University (03/2023-06/2023).
 * **MRes in Advanced Mathematics**. Universidad Autónoma de Madrid (2017-2018).
 * **BS in Mathematics**. Universidad Autónoma de Madrid (2013-2017).
 
